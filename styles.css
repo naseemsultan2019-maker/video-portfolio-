@@ -424,30 +424,41 @@ p { margin: 0; }
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  padding: 10px 12px 12px;
-  background:
-    linear-gradient(to top, color-mix(in oklab, var(--role) 55%, transparent) 0 3px, transparent 3px),
-    color-mix(in oklab, var(--role) 24%, #17181a);
-  background-color: #1d1f22;
-}
-
-.slate-format {
-  align-self: flex-start;
-  font-size: 0.6875rem;
-  font-weight: 600;
-  letter-spacing: 0.02em;
-  color: color-mix(in oklab, var(--role) 55%, #ffffff);
-  font-variant-numeric: tabular-nums;
+  gap: 8px;
+  padding: 12px 14px 14px;
+  text-align: left;
+  background-color: #2a2c30;
+  background-image:
+    linear-gradient(165deg,
+      color-mix(in oklab, var(--role) 62%, #141517) 0%,
+      color-mix(in oklab, var(--role) 22%, #141517) 70%);
 }
 
 .slate-title {
-  font-size: clamp(1.4rem, 2.6vw, 2.2rem);
+  order: -1;
+  font-size: clamp(1.5rem, 2.5vw, 2.25rem);
   font-stretch: 62%;
   font-weight: 800;
   line-height: 0.95;
-  color: var(--ink);
+  color: #ffffff;
   overflow-wrap: anywhere;
+  text-wrap: balance;
 }
+
+.card.is-horizontal .slate-title { font-size: clamp(2rem, 4vw, 3.5rem); max-width: 12ch; }
+
+.slate-format {
+  align-self: flex-start;
+  padding: 2px 6px;
+  border-radius: 3px;
+  background: rgba(10, 10, 12, 0.35);
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 0.6875rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.clip-frame .slate { padding: 8px; }
 
 /* Sections */
 
@@ -561,6 +572,7 @@ p { margin: 0; }
 .card-media {
   position: relative;
   display: block;
+  text-align: left;
   width: 100%;
   aspect-ratio: var(--ratio);
   padding: 0;

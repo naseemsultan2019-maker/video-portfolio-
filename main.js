@@ -178,7 +178,10 @@ function headOffset() {
 
 function layoutTimeline() {
   const width = tlScroll.clientWidth;
-  const head = Math.round(width * (width < 640 ? 0.3 : 0.22));
+  // Park the playhead on the page's left content edge so the timeline lines up with the text above it.
+  const anchor = document.querySelector(".hero .wrap");
+  const edge = anchor ? anchor.getBoundingClientRect().left - tlScroll.getBoundingClientRect().left : 16;
+  const head = Math.round(Math.max(16, edge));
   timeline.style.setProperty("--head", `${head}px`);
   timeline.style.setProperty("--tail", `${width - head}px`);
   renderRuler();
