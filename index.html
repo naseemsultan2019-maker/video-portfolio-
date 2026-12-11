@@ -6,7 +6,7 @@
   <title>Nash Sultan — AI Video Editor for Brands &amp; Creators</title>
   <meta name="description" content="Nash Sultan is a freelance AI video editor in the Philippines. He cuts AI ad reels, founder avatars, and short films for brands and creators in the US, UK, Europe, and Australia, and grades in Final Cut.">
   <meta name="author" content="Nash Sultan">
-  <meta name="theme-color" content="#0c0b0a">
+  <meta name="theme-color" content="#26272a">
   <meta name="color-scheme" content="dark">
   <link rel="canonical" href="https://naseemsultan2019-maker.github.io/video-portfolio-/">
   <meta property="og:type" content="website">
@@ -28,7 +28,7 @@
   <link rel="apple-touch-icon" href="nash-photo.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <script type="application/ld+json">
   {
@@ -50,11 +50,8 @@
   <header class="site-header">
     <div class="wrap header-inner">
       <a class="brand" href="#top">
-        <img src="nash-photo.jpg" alt="" width="36" height="36">
-        <span>
-          <span class="brand-name">Nash Sultan</span>
-          <span class="brand-role">AI video editor</span>
-        </span>
+        <img src="nash-photo.jpg" alt="" width="32" height="32">
+        <span class="brand-name">Nash Sultan</span>
       </a>
       <nav class="site-nav" aria-label="Page">
         <a href="#work">Work</a>
@@ -62,83 +59,85 @@
         <a href="#process">Process</a>
         <a href="#about">About</a>
       </nav>
-      <a class="button" href="#contact">Hire me</a>
+      <a class="button button-small" href="#contact">Hire me</a>
     </div>
   </header>
 
   <main>
     <section class="hero" aria-labelledby="hero-title">
-      <div class="wrap hero-grid is-vertical">
-        <div class="hero-copy">
-          <p class="kicker">Philippines · US, UK, Europe, Australia</p>
-          <h1 id="hero-title">
-            <span class="name">Nash Sultan</span>
-            <span class="role">AI Video Editor for Brands &amp; Creators</span>
-          </h1>
+      <div class="wrap">
+        <h1 id="hero-title" class="hero-title">
+          <span class="hero-name">Nash Sultan</span>
+          <span class="hero-role">AI video editor for brands and creators</span>
+        </h1>
+        <div class="hero-body">
           <p class="lede">I cut AI-assisted ads, founder avatars, and short films for brands that need a finished piece. Generated footage, edited and graded in Final Cut.</p>
-          <div class="actions">
-            <a class="button" href="#contact">Hire me</a>
-            <a class="button secondary" href="#work">View work</a>
+          <div class="hero-side">
+            <div class="actions">
+              <button type="button" class="button" id="play-showreel" hidden>Play showreel</button>
+              <a class="button button-quiet" href="#contact">Hire me</a>
+            </div>
+            <p class="hero-where">Based in the Philippines. Online for US hours, and taking briefs from the UK, Europe, and Australia.</p>
           </div>
-          <ul class="facts">
-            <li>Overlaps US time zones</li>
-            <li>Vertical reels and widescreen</li>
-            <li>Final Cut color</li>
-          </ul>
         </div>
-        <div id="showreel" class="showreel is-vertical"></div>
+      </div>
+
+      <div class="timeline" id="timeline" hidden>
+        <div class="tl-stage">
+          <div class="tl-playhead" aria-hidden="true">
+            <span class="tl-readout"><span id="tl-time">00:00:00:00</span><span id="tl-clip" class="tl-clip-name"></span></span>
+          </div>
+          <div class="tl-scroll" id="tl-scroll" tabindex="0" role="region" aria-label="Timeline of every piece. Scroll sideways to scrub, and choose a clip to play it.">
+            <div class="tl-ruler" id="tl-ruler" aria-hidden="true"></div>
+            <ul class="tl-track" id="tl-track"></ul>
+          </div>
+        </div>
+        <p class="wrap tl-hint">Drag or scroll the timeline to scrub. Choose any clip to play it.</p>
       </div>
     </section>
 
-    <section id="work">
+    <section id="work" class="section" aria-labelledby="work-title">
       <div class="wrap">
         <div class="section-head">
-          <p class="kicker">Work</p>
-          <h2>Selected work</h2>
-          <p>Brand films and explainers from client projects.</p>
+          <h2 id="work-title">Selected work</h2>
+          <p>Product reels, brand and culture films, training videos, and a launch trailer from client projects. Each one plays right here.</p>
         </div>
         <div id="filters" class="filters" role="toolbar" aria-label="Filter work by category"></div>
         <p id="work-status" class="visually-hidden" aria-live="polite"></p>
-        <div id="grid" class="grid"></div>
+        <div id="grid" class="sheet"></div>
       </div>
     </section>
 
-    <section id="services">
-      <div class="wrap">
+    <section id="services" class="section" aria-labelledby="services-title">
+      <div class="wrap split">
         <div class="section-head">
-          <p class="kicker">Services</p>
-          <h2>What I cut</h2>
+          <h2 id="services-title">What I cut</h2>
           <p>From the first generated frame to a file you can post.</p>
         </div>
-        <div class="services">
-          <article class="service">
-            <p class="num">01</p>
-            <h3>AI ad reels</h3>
-            <p>Product and offer reels built for paid social and organic feeds, with a hook in the first seconds and a cut that matches the script.</p>
-          </article>
-          <article class="service">
-            <p class="num">02</p>
-            <h3>AI twin / founder content</h3>
-            <p>Talking-avatar and founder videos that stay on message, with a voice, a pace, and a finish that does not look like a raw generation.</p>
-          </article>
-          <article class="service">
-            <p class="num">03</p>
-            <h3>Short-form editing</h3>
-            <p>Reels, cutdowns, and series edits. Structure, captions, and timing for the platforms you actually post to.</p>
-          </article>
-          <article class="service">
-            <p class="num">04</p>
-            <h3>Color grading in Final Cut</h3>
-            <p>One grade across generated shots and live footage, so the piece feels like a single film instead of a stack of clips.</p>
-          </article>
-        </div>
+        <dl class="services">
+          <div class="service">
+            <dt>AI ad reels</dt>
+            <dd>Product and offer reels built for paid social and organic feeds, with a hook in the first seconds and a cut that matches the script.</dd>
+          </div>
+          <div class="service">
+            <dt>AI twin and founder content</dt>
+            <dd>Talking-avatar and founder videos that stay on message, with a voice, a pace, and a finish that does not look like a raw generation.</dd>
+          </div>
+          <div class="service">
+            <dt>Short-form editing</dt>
+            <dd>Reels, cutdowns, and series edits. Structure, captions, and timing for the platforms you actually post to.</dd>
+          </div>
+          <div class="service">
+            <dt>Color grading in Final Cut</dt>
+            <dd>One grade across generated shots and live footage, so the piece feels like a single film instead of a stack of clips.</dd>
+          </div>
+        </dl>
       </div>
     </section>
 
-    <section id="tools" aria-labelledby="tools-title">
-      <div class="wrap">
+    <section id="tools" class="section section-tight" aria-labelledby="tools-title">
+      <div class="wrap split">
         <div class="section-head">
-          <p class="kicker">Tools</p>
           <h2 id="tools-title">The bench</h2>
           <p>Used where they help the shot. The edit still happens in Final Cut.</p>
         </div>
@@ -157,35 +156,30 @@
       </div>
     </section>
 
-    <section id="process">
+    <section id="process" class="section" aria-labelledby="process-title">
       <div class="wrap">
         <div class="section-head">
-          <p class="kicker">Process</p>
-          <h2>How a job runs</h2>
+          <h2 id="process-title">How a job runs</h2>
+          <p>Five steps from your brief to the files you post.</p>
         </div>
         <ol class="steps">
           <li>
-            <p class="num">01</p>
             <h3>Brief</h3>
             <p>Audience, offer, references, and where the film will be posted.</p>
           </li>
           <li>
-            <p class="num">02</p>
-            <h3>Storyboard / shot list</h3>
+            <h3>Storyboard and shot list</h3>
             <p>The beats, the hook, and what we generate versus what you already have.</p>
           </li>
           <li>
-            <p class="num">03</p>
             <h3>Generate</h3>
             <p>Frames, voice, and music from the tools that fit the job.</p>
           </li>
           <li>
-            <p class="num">04</p>
             <h3>Edit and grade</h3>
             <p>Assembly, sound, captions, and the grade in Final Cut.</p>
           </li>
           <li>
-            <p class="num">05</p>
             <h3>Deliver</h3>
             <p>Exports sized for the platforms you post to, plus a project handoff if you want it.</p>
           </li>
@@ -193,51 +187,48 @@
       </div>
     </section>
 
-    <section id="about">
+    <section id="about" class="section" aria-labelledby="about-title">
       <div class="wrap about-grid">
-        <img class="portrait" src="nash-photo.jpg" width="800" height="800" alt="Nash Sultan">
+        <img class="portrait" src="nash-photo.jpg" width="800" height="800" alt="Nash Sultan" loading="lazy">
         <div class="about-copy">
-          <p class="kicker">About</p>
-          <h2>Editor in the Philippines, online for US hours</h2>
+          <h2 id="about-title">Editor in the Philippines, online for US hours</h2>
           <p>I'm Nash Sultan, a freelance video editor based in the Philippines. Brands and creators hire me when generated footage needs an editor: a structure, a pace, sound, and color.</p>
           <p>I overlap US time zones for reviews and delivery, and I take briefs from the UK, Europe, and Australia. The work is remote. You send the brief. I send the cut.</p>
         </div>
       </div>
     </section>
 
-    <section id="contact">
+    <section id="contact" class="section contact" aria-labelledby="contact-title">
       <div class="wrap">
-        <div class="hire">
-          <div>
-            <p class="kicker">Contact</p>
-            <h2>Hire me</h2>
-            <p class="lede">Send a brief, a reference, and when you need the first cut. Email is the fastest way in.</p>
-            <a class="email-link" id="contact-email" href="mailto:naseemsultan2019@gmail.com">naseemsultan2019@gmail.com</a>
-          </div>
-          <div class="contact-list">
-            <a id="contact-phone" href="tel:092411231580">092411231580</a>
-            <a id="contact-x" href="https://x.com/nashpeppers4" target="_blank" rel="noopener noreferrer">X · @nashpeppers4</a>
-            <a id="contact-upwork" hidden>Upwork</a>
-            <a id="contact-linkedin" hidden>LinkedIn</a>
-          </div>
-        </div>
+        <h2 id="contact-title">Hire me</h2>
+        <p class="lede">Send a brief, a reference, and when you need the first cut. Email is the fastest way in.</p>
+        <a class="email-link" id="contact-email" href="mailto:naseemsultan2019@gmail.com">naseemsultan2019@gmail.com</a>
+        <ul class="contact-list">
+          <li><a id="contact-phone" href="tel:092411231580">092411231580</a></li>
+          <li><a id="contact-x" href="https://x.com/nashpeppers4" target="_blank" rel="noopener noreferrer">X: @nashpeppers4</a></li>
+          <li><a id="contact-upwork" hidden>Upwork</a></li>
+          <li><a id="contact-linkedin" hidden>LinkedIn</a></li>
+        </ul>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="wrap">Nash Sultan · AI video editor · Philippines</div>
+    <div class="wrap">Nash Sultan, AI video editor in the Philippines</div>
   </footer>
 
   <dialog id="player" class="player" aria-labelledby="player-title">
-    <div class="player-top">
-      <p id="player-title" class="player-title"></p>
+    <div class="player-shell">
+      <div id="player-frame" class="player-frame is-horizontal"></div>
+      <div class="player-info">
+        <p class="role-tag" id="player-role"></p>
+        <h2 id="player-title" class="player-title"></h2>
+        <p id="player-desc" class="player-desc"></p>
+        <ul id="player-tools" class="tool-list"></ul>
+        <a id="player-open" class="player-open" href="" target="_blank" rel="noopener noreferrer">Open original</a>
+      </div>
       <button type="button" id="player-close" class="player-close">Close</button>
     </div>
-    <div id="player-frame" class="player-frame is-horizontal"></div>
-    <p class="player-top">
-      <a id="player-open" class="player-open" href="" target="_blank" rel="noopener noreferrer">Open original</a>
-    </p>
   </dialog>
 
   <script type="module" src="main.js"></script>

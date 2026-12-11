@@ -21,7 +21,7 @@ Then open `http://localhost:8765`.
 {
   "title": "Summer offer reel",
   "description": "One or two sentences on what the piece is.",
-  "category": "AI Ads & Reels",
+  "category": "Product Reels & Ads",
   "tools": ["Higgsfield", "Final Cut Pro"],
   "url": "https://drive.google.com/file/d/FILE_ID/view?usp=sharing",
   "orientation": "vertical",
@@ -39,17 +39,21 @@ Then open `http://localhost:8765`.
 | `tools` | A list of tools, or `[]`. |
 | `url` | A Google Drive share link, or a YouTube or Vimeo link. |
 | `orientation` | `vertical` for 9:16, `horizontal` for 16:9. |
-| `thumbnail` | Optional image path, such as `thumbs/my-piece.jpg`, or a full image URL. Leave `""` for a plain poster. |
-| `showreel` | `true` on the one film that should sit in the hero. Leave it `true` on only one entry. |
+| `thumbnail` | Optional image path, such as `thumbs/my-piece.jpg`, or a full image URL. Leave `""` and the page draws a title card in the category colour. |
+| `showreel` | `true` on the one film that the hero's Play showreel button opens. Leave it `true` on only one entry. |
 | `placeholder` | `false` for real work. Entries with `true` stay in this file and are not shown on the site. Set this to `false` when the link is real. |
 
-Categories:
+Categories (each has its own colour on the timeline, the filters, and the cards; the colours live at the top of `main.js`):
 
-- `AI Ads & Reels`
+- `Product Reels & Ads`
+- `Brand & Culture Films`
+- `Training & Explainers`
+- `Trailers & Cinematic`
 - `AI Twins & Talking Avatars`
 - `Claymation & Stylized`
-- `Trailers & Cinematic`
-- `Brand & Explainer`
+- `Occasion Films`
+
+A category only shows on the page once it has at least one real piece.
 
 A normal Google Drive share link (`/view` or `?usp=sharing`) is enough. The page turns it into a `/preview` embed. YouTube and Vimeo links play in the same window. Other links open in a new tab.
 
@@ -63,7 +67,7 @@ These stay in `videos.json` and are hidden on the site until you fill them in:
 
 - `contact.upwork` — your Upwork profile URL. The link appears once this is a real URL.
 - `contact.linkedin` — your LinkedIn profile URL. The link appears once this is a real URL.
-- Seven sample videos whose titles start with `PLACEHOLDER —` (AI ads, AI twins, claymation, trailers). They are skipped while `placeholder` is `true`. Replace the title, description, tools, and `url`, then set `placeholder` to `false`. Delete a slot you do not need.
+- Seven sample videos whose titles start with `PLACEHOLDER —` (product reels and ads, AI twins, claymation, trailers). They are skipped while `placeholder` is `true`. Replace the title, description, tools, and `url`, then set `placeholder` to `false`. Delete a slot you do not need.
 
 Already filled from the previous site. Change them in `videos.json` if they are out of date, and update the same email in `index.html` (the contact link and the page metadata):
 
