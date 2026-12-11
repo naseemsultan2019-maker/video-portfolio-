@@ -39,6 +39,8 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
+[hidden] { display: none !important; }
+
 img { max-width: 100%; display: block; }
 
 a { color: inherit; }
@@ -866,7 +868,7 @@ p { margin: 0; }
   grid-template-columns: minmax(0, 1fr) 300px;
 }
 
-.player.is-vertical { width: auto; max-width: calc(100vw - 32px); }
+.player.is-vertical { width: fit-content; max-width: calc(100vw - 32px); }
 
 .player.is-vertical .player-shell { grid-template-columns: auto 300px; }
 
