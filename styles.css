@@ -243,8 +243,8 @@ p { margin: 0; }
 .timeline {
   --clip-h: 150px;
   --band-h: 22px;
-  --head: 22vw;
-  --tail: 78vw;
+  --head: max(var(--gutter), calc((100vw - var(--wrap)) / 2));
+  --tail: calc(100vw - var(--head));
   margin-top: clamp(28px, 4vw, 48px);
 }
 
@@ -987,6 +987,12 @@ p { margin: 0; }
 
 @media (max-width: 720px) {
   .site-nav { display: none; }
+
+  .hero-name {
+    width: min-content;
+    font-size: clamp(4.5rem, 30vw, 9rem);
+    line-height: 0.86;
+  }
 
   .timeline {
     --clip-h: 108px;
