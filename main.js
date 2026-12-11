@@ -57,6 +57,7 @@ try {
   renderGrid();
 } catch (error) {
   console.error(error);
+  timeline.hidden = true;
   showLoadError();
 }
 
@@ -134,8 +135,10 @@ function setupShowreel() {
 /* Hero timeline */
 
 function renderTimeline() {
-  if (!videos.length) return;
-  timeline.hidden = false;
+  if (!videos.length) {
+    timeline.hidden = true;
+    return;
+  }
   tlTrack.replaceChildren();
   videos.forEach((video, index) => {
     const item = document.createElement("li");

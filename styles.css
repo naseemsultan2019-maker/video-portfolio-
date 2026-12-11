@@ -302,6 +302,7 @@ p { margin: 0; }
 }
 
 .tl-track {
+  min-height: calc(var(--clip-h) + var(--band-h) + 2px);
   display: flex;
   gap: 3px;
   width: max-content;
