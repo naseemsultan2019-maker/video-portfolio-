@@ -64,6 +64,61 @@
       "thumbnail": "thumbs/meeting-place.jpg",
       "showreel": false,
       "placeholder": false
+    },
+    {
+      "title": "Golf 101: Parts of a Golf Course",
+      "description": "A beginner-friendly training video on the parts of a golf course, for new team members.",
+      "category": "Training & Explainers",
+      "tools": [],
+      "url": "https://drive.google.com/file/d/1ZbyZoJfOYKHQsqsWz2tXISo_f8mtGtcU/view?usp=drive_link",
+      "orientation": "horizontal",
+      "thumbnail": "thumbs/golf-101.jpg",
+      "showreel": false,
+      "placeholder": false
+    },
+    {
+      "title": "Games of Golf",
+      "description": "An easy-to-follow training video on the different ways to play a round of golf.",
+      "category": "Training & Explainers",
+      "tools": [],
+      "url": "https://drive.google.com/file/d/1gGiY_ivGqq2p5f77VgZu-8SWn5rqKRLU/view?usp=drive_link",
+      "orientation": "horizontal",
+      "thumbnail": "thumbs/games-of-golf.jpg",
+      "showreel": false,
+      "placeholder": false
+    },
+    {
+      "title": "Beyond the Call",
+      "description": "A brand story on how a support team listens, builds trust, and shows up for every customer.",
+      "category": "Brand & Culture Films",
+      "tools": [],
+      "url": "https://drive.google.com/file/d/1evJhamT_Wex0-Yk-DQjaHv2IceMnra03/view?usp=drive_link",
+      "orientation": "vertical",
+      "thumbnail": "thumbs/beyond-the-call.jpg",
+      "showreel": false,
+      "placeholder": false
+    },
+    {
+      "title": "Built Different",
+      "description": "A one-minute brand reel about a support team that takes every customer personally.",
+      "category": "Brand & Culture Films",
+      "tools": [],
+      "url": "https://drive.google.com/file/d/1THJEEjSHJIkTTP3qBscp1kBAhjXDz2Ux/view?usp=sharing",
+      "orientation": "vertical",
+      "thumbnail": "thumbs/built-different.jpg",
+      "showreel": false,
+      "placeholder": false
+    },
+    {
+      "title": "Cattle Creek",
+      "description": "A highlight film from a team golf day.",
+      "category": "Brand & Culture Films",
+      "tools": [],
+      "url": "https://drive.google.com/file/d/1uoJLNh7EhPOnnHwsBJDVZpPRBi80RWBE/view?usp=drive_link",
+      "orientation": "horizontal",
+      "thumbnail": "thumbs/cattle-creek.jpg",
+      "showreel": false,
+      "placeholder": false
     }
   ]
 }
