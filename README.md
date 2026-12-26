@@ -72,7 +72,7 @@ These stay in `videos.json` and are hidden on the site until you fill them in:
 Already filled from the previous site. Change them in `videos.json` if they are out of date, and update the same email in `index.html` (the contact link and the page metadata):
 
 - Email: `naseemsultan2019@gmail.com`
-- Phone: `092411231580`
+- Phone: `+63 924 113 1580`
 - X: [@nashpeppers4](https://x.com/nashpeppers4)
 
 The 12 films that were saved in the old page source are already in `videos.json` (brand reels, training videos, and two occasion films). Orientations were taken from each file's preview frame. `Top From Home – Reel` had no preview frame, so it is marked `vertical` because it is a short-form reel. Change `orientation` if a frame looks wrong.
