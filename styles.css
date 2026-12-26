@@ -250,6 +250,8 @@ p { margin: 0; }
   margin-top: clamp(28px, 4vw, 48px);
 }
 
+.timeline.is-short { --clip-h: clamp(150px, 20vw, 262px); }
+
 .tl-stage {
   position: relative;
   background: var(--bg-well);
@@ -572,6 +574,30 @@ p { margin: 0; }
   min-width: 0;
 }
 
+.sheet.is-short::after { display: none; }
+
+/* The film the hero button plays: a wide cover with its write-up beside it */
+.card.is-featured {
+  flex-basis: 100%;
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+  gap: 12px 32px;
+  align-items: center;
+}
+
+.card.is-featured .card-body { padding-top: 0; }
+
+.card.is-featured h3 {
+  font-size: clamp(1.75rem, 3.2vw, 2.75rem);
+  font-stretch: 62%;
+  font-weight: 800;
+  line-height: 0.98;
+}
+
+.card.is-featured .role-tag { margin-top: 12px; }
+
+.card.is-featured .description { margin-top: 12px; font-size: 1.0625rem; }
+
 .card-media {
   position: relative;
   display: block;
@@ -721,6 +747,39 @@ p { margin: 0; }
   border-radius: var(--radius);
   font-size: 0.9375rem;
   color: var(--ink);
+}
+
+/* Experience */
+
+.jobs {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.jobs li {
+  display: grid;
+  grid-template-columns: 11.5em minmax(0, 1fr);
+  gap: 4px 24px;
+  padding: 20px 0;
+  border-top: 1px solid var(--line);
+}
+
+.jobs h3 {
+  font-size: 1.25rem;
+  font-stretch: 75%;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.jobs p { color: var(--muted); }
+
+.jobs h3 + p { margin-top: 6px; }
+
+.jobs .job-dates {
+  color: var(--faint);
+  font-size: 0.9375rem;
+  font-variant-numeric: tabular-nums;
 }
 
 /* Process: a real sequence, laid out like markers on a track */
@@ -1001,7 +1060,13 @@ p { margin: 0; }
     --band-h: 20px;
   }
 
-  .services { grid-template-columns: minmax(0, 1fr); }
+  .timeline.is-short { --clip-h: 150px; }
+
+  .services,
+  .jobs li,
+  .card.is-featured { grid-template-columns: minmax(0, 1fr); }
+
+  .card.is-featured h3 { font-size: 1.75rem; }
 
   .sheet {
     display: grid;

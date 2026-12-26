@@ -12,6 +12,7 @@ const CATEGORIES = [
 const NEUTRAL = "#9a9ca0";
 const FPS = 24;
 const PX_PER_SECOND = 30;
+const SHORT_LIST = 6;
 
 const filters = document.querySelector("#filters");
 const grid = document.querySelector("#grid");
@@ -51,6 +52,11 @@ try {
   if (!data || !Array.isArray(data.videos)) throw new Error("videos.json needs a videos array");
   videos = data.videos.filter((video) => video && typeof video.title === "string" && video.placeholder !== true);
   applyContact(data.contact);
+  // A short list gets bigger covers and no category filter.
+  const short = videos.length <= SHORT_LIST;
+  timeline.classList.toggle("is-short", short);
+  grid.classList.toggle("is-short", short);
+  filters.hidden = short;
   setupShowreel();
   renderTimeline();
   renderFilters();
@@ -318,6 +324,7 @@ function renderGrid() {
 function createCard(video) {
   const card = document.createElement("article");
   card.className = `card ${isVertical(video) ? "is-vertical" : "is-horizontal"}`;
+  if (video.showreel && activeCategory === "All") card.classList.add("is-featured");
   card.style.setProperty("--role", roleColor(video.category));
   card.style.setProperty("--ratio", String(ratio(video)));
 

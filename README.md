@@ -1,6 +1,6 @@
 # Nash Sultan — video portfolio
 
-Static portfolio for GitHub Pages: [naseemsultan2019-maker.github.io/video-portfolio-](https://naseemsultan2019-maker.github.io/video-portfolio-/). There is no backend and no public edit mode. Visitors all see the same videos, from [`videos.json`](videos.json).
+Static portfolio: [nash-portfolio-alpha.vercel.app](https://nash-portfolio-alpha.vercel.app/). There is no backend and no public edit mode. Visitors all see the same videos, from [`videos.json`](videos.json).
 
 Preview locally with a small server (opening the file directly will not load the video list):
 
@@ -15,7 +15,7 @@ Then open `http://localhost:8765`.
 1. Open `videos.json`.
 2. Copy one object inside the `videos` array.
 3. Paste it where you want it to appear. Order in the file is order on the page.
-4. Fill in the fields and save. Commit and push to `main` so GitHub Pages updates.
+4. Fill in the fields and save. Commit and push to `main` and the site updates.
 
 ```json
 {
@@ -40,7 +40,7 @@ Then open `http://localhost:8765`.
 | `url` | A Google Drive share link, or a YouTube or Vimeo link. |
 | `orientation` | `vertical` for 9:16, `horizontal` for 16:9. |
 | `thumbnail` | Optional image path, such as `thumbs/my-piece.jpg`, or a full image URL. Leave `""` and the page draws a title card in the category colour. |
-| `showreel` | `true` on the one film that the hero's Play showreel button opens. Leave it `true` on only one entry. |
+| `showreel` | `true` on the one film that the hero button plays. It also gets the wide cover at the top of the work list. Leave it `true` on only one entry. |
 | `placeholder` | `false` for real work. Entries with `true` stay in this file and are not shown on the site. Set this to `false` when the link is real. |
 
 Categories (each has its own colour on the timeline, the filters, and the cards; the colours live at the top of `main.js`):
@@ -67,14 +67,9 @@ These stay in `videos.json` and are hidden on the site until you fill them in:
 
 - `contact.upwork` — your Upwork profile URL. The link appears once this is a real URL.
 - `contact.linkedin` — your LinkedIn profile URL. The link appears once this is a real URL.
-- Seven sample videos whose titles start with `PLACEHOLDER —` (product reels and ads, AI twins, claymation, trailers). They are skipped while `placeholder` is `true`. Replace the title, description, tools, and `url`, then set `placeholder` to `false`. Delete a slot you do not need.
 
 Already filled from the previous site. Change them in `videos.json` if they are out of date, and update the same email in `index.html` (the contact link and the page metadata):
 
 - Email: `naseemsultan2019@gmail.com`
 - Phone: `+63 924 113 1580`
 - X: [@nashpeppers4](https://x.com/nashpeppers4)
-
-The 12 films that were saved in the old page source are already in `videos.json` (brand reels, training videos, and two occasion films). Orientations were taken from each file's preview frame. `Top From Home – Reel` had no preview frame, so it is marked `vertical` because it is a short-form reel. Change `orientation` if a frame looks wrong.
-
-The old public edit button stored changes only in that browser, under the localStorage key `pgVideoPortfolioDataV2`. Those browser-only edits were not in the repository, so they are not on this page. Paste any missing links into `videos.json`.
