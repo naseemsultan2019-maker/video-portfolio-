@@ -11,6 +11,17 @@
   },
   "videos": [
     {
+      "title": "Lucky 13",
+      "description": "A 30-second e-bike giveaway ad, made to a gym's brief: bad luck piles up until check-in 13.",
+      "category": "Product Reels & Ads",
+      "tools": ["Muse Image 2", "Muse Video 2", "ElevenLabs", "Sonilo"],
+      "url": "videos/lucky-13.mp4",
+      "orientation": "vertical",
+      "thumbnail": "thumbs/lucky-13.jpg",
+      "showreel": false,
+      "placeholder": false
+    },
+    {
       "title": "Iron Axe Launch Trailer",
       "description": "A launch trailer for a marketing software product, delivered as a 16:9 cut and a 9:16 cut for social, each with and without music.",
       "category": "Trailers & Cinematic",

@@ -37,7 +37,7 @@ Then open `http://localhost:8765`.
 | `description` | A short line for the card. |
 | `category` | One of the names below, spelled the same way. |
 | `tools` | A list of tools, or `[]`. |
-| `url` | A Google Drive share link, or a YouTube or Vimeo link. |
+| `url` | A Google Drive share link, a YouTube or Vimeo link, or the path of an MP4 in this repository, such as `videos/my-piece.mp4`. |
 | `orientation` | `vertical` for 9:16, `horizontal` for 16:9. |
 | `thumbnail` | Optional image path, such as `thumbs/my-piece.jpg`, or a full image URL. Leave `""` and the page draws a title card in the category colour. |
 | `showreel` | `true` on the one film that the hero's Play showreel button opens. Leave it `true` on only one entry. |
@@ -55,7 +55,7 @@ Categories (each has its own colour on the timeline, the filters, and the cards;
 
 A category only shows on the page once it has at least one real piece.
 
-A normal Google Drive share link (`/view` or `?usp=sharing`) is enough. The page turns it into a `/preview` embed. YouTube and Vimeo links play in the same window. Other links open in a new tab.
+A normal Google Drive share link (`/view` or `?usp=sharing`) is enough. The page turns it into a `/preview` embed. YouTube and Vimeo links play in the same window. An MP4 in the `videos` folder plays there too, in the browser's own player. Other links open in a new tab.
 
 Vertical films keep a 9:16 frame. They are not stretched into a widescreen box.
 

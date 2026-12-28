@@ -409,8 +409,9 @@ function playIcon() {
 /* Player */
 
 function openPlayer(video) {
-  const src = embedSrc(video.url);
-  const pageUrl = safeUrl(video.url);
+  const film = filmPath(video.url);
+  const src = film || embedSrc(video.url);
+  const pageUrl = film || safeUrl(video.url);
   if (!src) {
     if (pageUrl) window.open(pageUrl, "_blank", "noopener");
     return;
@@ -418,14 +419,8 @@ function openPlayer(video) {
   const vertical = isVertical(video);
   player.classList.toggle("is-vertical", vertical);
   playerFrame.className = `player-frame ${vertical ? "is-vertical" : "is-horizontal"}`;
-  playerFrame.replaceChildren();
-  const iframe = document.createElement("iframe");
-  iframe.src = src;
-  iframe.title = video.title;
-  iframe.allow = "autoplay; fullscreen; picture-in-picture";
-  iframe.allowFullscreen = true;
-  iframe.referrerPolicy = "strict-origin-when-cross-origin";
-  playerFrame.append(iframe);
+  const media = film ? filmPlayer(video, film) : embedPlayer(video, src);
+  playerFrame.replaceChildren(media);
 
   playerTitle.textContent = video.title;
   playerRole.textContent = video.category || "Work";
@@ -442,11 +437,38 @@ function openPlayer(video) {
   playerTools.hidden = !playerTools.children.length;
   playerOpen.href = pageUrl || src;
   if (!player.open) player.showModal();
+  if (film) media.play().catch(() => {}); // If the browser blocks it, the controls are there to press play.
+}
+
+function embedPlayer(video, src) {
+  const iframe = document.createElement("iframe");
+  iframe.src = src;
+  iframe.title = video.title;
+  iframe.allow = "autoplay; fullscreen; picture-in-picture";
+  iframe.allowFullscreen = true;
+  iframe.referrerPolicy = "strict-origin-when-cross-origin";
+  return iframe;
+}
+
+function filmPlayer(video, film) {
+  const media = document.createElement("video");
+  media.src = film;
+  media.poster = posterSrc(video);
+  media.controls = true;
+  media.playsInline = true;
+  media.setAttribute("aria-label", video.title);
+  return media;
 }
 
 function closePlayer() {
   if (player.open) player.close();
   playerFrame.replaceChildren();
+}
+
+// An MP4 kept in this repository, such as videos/lucky-13.mp4.
+function filmPath(url) {
+  const path = String(url || "").trim();
+  return /^[a-z0-9_-][a-z0-9_./-]*\.mp4$/i.test(path) && !path.includes("..") ? path : "";
 }
 
 function embedSrc(url) {

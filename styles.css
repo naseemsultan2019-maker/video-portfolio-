@@ -885,7 +885,8 @@ p { margin: 0; }
   justify-self: center;
 }
 
-.player-frame iframe {
+.player-frame iframe,
+.player-frame video {
   display: block;
   width: 100%;
   height: 100%;
@@ -1025,11 +1026,11 @@ p { margin: 0; }
     border-radius: 0;
   }
 
-  .player.is-vertical { width: 100vw; }
+  .player.is-vertical { width: 100vw; max-width: 100vw; }
 
   .player-frame.is-vertical { height: 72dvh; }
 
-  .player-close { top: auto; bottom: 16px; right: 16px; }
+  .player-close { position: fixed; top: auto; bottom: 16px; right: 16px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
